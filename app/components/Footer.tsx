@@ -67,7 +67,7 @@ export default function Footer() {
 
             <Link href={wafuSocial.twitter} target="_blank">
               <div className="hover:bg-[#1DA1F2] p-2 rounded-xs relative">
-                <FaTwitter size={40} />
+                <FaTwitter size={40} title="twitter" />
                 {/* <div className="box-background bg-[#dfe3ee] h-10 w-6 absolute inset-0 left-5 top-2 z-0" /> */}
               </div>
             </Link>

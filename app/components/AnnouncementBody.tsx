@@ -47,7 +47,7 @@ export default function AnnouncementBody({
             <span className="text-2xl">
               {formatDate(announcement.createdAt)}
             </span>
-            <h3 className="break-all min-w-0">{announcement.title}</h3>
+            <h3 className="break-all">{announcement.title}</h3>
             <div className="flex flex-row items-center gap-5">
               {announcement.subTitle && (
                 <span className="text-2xl font-semibold">
@@ -77,7 +77,7 @@ export default function AnnouncementBody({
                 USE_PROFILES: { html: true },
               }),
             }}
-            className=""
+            className="[&_ul]:list-disc [&_ol]:list-decimal [&_a]:underline [&_a]:text-blue-400"
           />
         </div>
       </article>
